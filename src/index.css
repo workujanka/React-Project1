@@ -1,0 +1,13 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+header {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#root {
+  max-width: 700px;
+  margin: 0 auto;
+}
